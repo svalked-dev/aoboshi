@@ -1,0 +1,25 @@
+dnf5 --installroot=/mnt \
+  --releasever=45 \
+  --setopt=install_weak_deps=False \
+  --nodocs \
+  install -y \
+  fedora-release-server \
+  fedora-repos \
+  systemd \
+  systemd-udev \
+  kernel-core \
+  kernel-modules \
+  dracut \
+  util-linux \
+  coreutils \
+  bash \
+  shadow-utils \
+  passwd \
+  sudo \
+  dnf5 \
+  btrfs-progs \
+  dosfstools \
+  grub2-efi-x64 \
+  grub2-tools \
+  efibootmgr \
+  NetworkManager
