@@ -1,5 +1,15 @@
 minimal `archinstall`-style tui installer for fedora written in rust.
 
+
+
+```ascii
+cargo build --release --target x86_64-unknown-linux-musl
+               __               __    _ 
+  ____ _____  / /_  ____  _____/ /_  (_)
+ / __ `/ __ \/ __ \/ __ \/ ___/ __ \/ / 
+/ /_/ / /_/ / /_/ / /_/ (__  ) / / / /  
+\__,_/\____/_.___/\____/____/_/ /_/_/
+```
 ## features
 
 - zero anaconda/gtk/python bloat (~630 mb disk footprint, ~240 mb ram on boot)
