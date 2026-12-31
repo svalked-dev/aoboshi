@@ -8,6 +8,7 @@ minimal `archinstall`-style tui installer for fedora written in rust.
  / __ `/ __ \/ __ \/ __ \/ ___/ __ \/ / 
 / /_/ / /_/ / /_/ / /_/ (__  ) / / / /  
 \__,_/\____/_.___/\____/____/_/ /_/_/
+
 ```
 ## features
 
