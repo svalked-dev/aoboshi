@@ -3,7 +3,6 @@ minimal `archinstall`-style tui installer for fedora written in rust.
 
 
 ```ascii
-cargo build --release --target x86_64-unknown-linux-musl
                __               __    _ 
   ____ _____  / /_  ____  _____/ /_  (_)
  / __ `/ __ \/ __ \/ __ \/ ___/ __ \/ / 
